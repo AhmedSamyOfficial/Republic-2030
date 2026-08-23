@@ -34,3 +34,12 @@ windows/x64/*.exe
 windows/arm64/*.exe
 nvda/addon/assets/content350/art/
 nvda/addon/assets/content350/audio/
+android/source/app/build/
+android/source/app/src/main/assets/content350/art/
+android/source/app/src/main/assets/content350/audio/
+app/
+code-modules-deck/
+lua-pack/
+nvda-addon/
+republic-2030-deck/
+windows-native/
