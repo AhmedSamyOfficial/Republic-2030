@@ -1,32 +1,26 @@
 # Republic 2030
 
-مشروع لعبة استراتيجية سياسية أصلية مبنية على Kotlin وJetpack Compose. يحاكي إدارة دولة بعد تحول سياسي عام 2030 عبر أنظمة العالم الحي، الاقتصاد، المجتمع، الدبلوماسية، القانون الدولي، العمليات المجردة، الجاهزية الدفاعية، المنظمات، الأقاليم، والحوار المحلي.
+لعبة استراتيجية جيوسياسية ومحاكاة لإدارة دولة بعد تحول سياسي في عام 2030. هذا المستودع يحفظ المصادر النهائية لكل منصة في مسارات منفصلة، بينما تحفظ الملفات التنفيذية الكبيرة داخل إصدارات GitHub مستقلة.
 
-## بنية المشروع
+## الإصدارات النهائية 26.0.0
 
-توجد المحركات في `app/src/main/java/com/republic2030/game/engine`، والمحتوى في `app/src/main/java/com/republic2030/game/content`، وواجهات Compose في حزمة اللعبة وملفات الواجهات. توجد الاختبارات في `app/src/test`. أما التقارير والمواد المستعادة من APK فتوجد في الجذر ومجلد `recovery`.
+| المنصة | الإصدار | التحميل |
+|---|---|---|
+| Android | 26.0.0 | [صفحة إصدار Android](https://github.com/almustasharahmedsamy/Republic-2030/releases/tag/android-v26.0.0) |
+| Windows x86 | 26.0.0 | [صفحة إصدار Windows x86](https://github.com/almustasharahmedsamy/Republic-2030/releases/tag/windows-x86-v26.0.0) |
+| Windows x64 | 26.0.0 | [صفحة إصدار Windows x64](https://github.com/almustasharahmedsamy/Republic-2030/releases/tag/windows-x64-v26.0.0) |
+| Windows ARM64 | 26.0.0 | [صفحة إصدار Windows ARM64](https://github.com/almustasharahmedsamy/Republic-2030/releases/tag/windows-arm64-v26.0.0) |
+| NVDA | 26.0.0 | [صفحة إصدار NVDA](https://github.com/almustasharahmedsamy/Republic-2030/releases/tag/nvda-v26.0.0) |
+| Jieshuo Plus / Lua | 26.0.0 | [صفحة إصدار Lua](https://github.com/almustasharahmedsamy/Republic-2030/releases/tag/lua-v26.0.0) |
 
-## سياسة الحفظ
+## هيكل المصدر
 
-يجب إنشاء commit قبل كل توسعة كبيرة، ووسم الإصدارات بصيغة `v0.x.y`. لا تُحفظ مفاتيح التوقيع أو الأسرار داخل Git. تحفظ بصمات APK وتقارير الحجم، بينما تبقى ملفات APK الكبيرة خارج المستودع أو في تخزين إصدار مخصص.
+يوجد مصدر Android داخل `android/source`، ومصدر Windows C++ داخل `windows/cpp`، مع مجلد مستقل لكل معمارية. توجد إضافة NVDA ومصدر Python داخل `nvda`، بينما توجد طبقة Lua/Luau داخل `lua`. ملفات البناء الكبيرة والنسخ النهائية تُرفق في GitHub Releases حتى يبقى تاريخ Git قابلاً للتنزيل والعمل.
 
-## البناء
+## ملاحظات التثبيت
 
-بعد تثبيت JDK 21 وAndroid SDK 35 وGradle 8.10.2:
+يستخدم Windows المثبت المناسب لمعمارية الجهاز. يحتاج إصدار NVDA إلى NVDA مثبتاً على Windows، بينما يعمل إصدار Jieshuo Plus كحزمة Lua/Luau مخصصة للقارئ وفق طريقة تثبيت الإضافات المدعومة في إصدار القارئ المستخدم. يجب فحص بصمة SHA-256 قبل التوزيع.
 
-```bash
-./gradlew testDebugUnitTest
-./gradlew assembleDebug
-```
+## المطور والرخصة
 
-يُفحص وجود الموارد داخل APK بعد البناء، ثم يُسجل الحجم وSHA-256 في تقرير الإصدار.
-
-## الاستعادة من APK
-
-ملفات Smali وتقارير WarRoomScreen الموجودة في `recovery/reverse-engineering` هي مواد تحليلية غير قابلة للتشغيل. لا تُنسخ نتائج التفكيك كلها إلى المصدر دفعة واحدة؛ تُراجع وتُنقل على مراحل مع اختبار كل مرحلة.
-
-## مبدأ التصميم
-
-الأنظمة العسكرية والأمنية داخل اللعبة تبقى على مستوى السياسات والجاهزية والتكلفة والإمداد والمخاطر الإنسانية والقانون الدولي، ولا تقدم تعليمات تشغيل أو تصنيع لأسلحة حقيقية.
-
-المطور: Ahmed Sami
+المطور: **أحمد سامي**. الاستخدام غير التجاري مسموح وفق `LICENSE-REPUBLIC-2030.md`. أي استخدام تجاري أو إعادة بيع أو إعادة ترخيص يحتاج موافقة وترخيصاً تجارياً مكتوباً من المطور.
