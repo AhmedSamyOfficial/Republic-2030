@@ -1,0 +1,36 @@
+# Build outputs and temporary extraction directories
+**/build/
+**/build-*/
+windows-native/build-installers/
+.tmp/
+recovery/tmp/
+recovery/apk/
+recovery/extracted/
+**/__pycache__/
+*.pyc
+*.log
+
+# Local secrets and signing material
+.env
+.env.*
+*.jks
+*.keystore
+
+# Binary release artifacts are attached to GitHub Releases, not Git history
+# Keep source assets and manifests in the repository.
+dist/*.apk
+dist/*.exe
+dist/*.nvda-addon
+dist/*.zip
+recovery/apk/*.apk
+android/builds-before/*.apk
+android/builds-before/**/*.apk
+android/builds-after/*.apk
+android/builds-after/**/*.apk
+nvda/builds/*.nvda-addon
+lua/builds/*.zip
+windows/x86/*.exe
+windows/x64/*.exe
+windows/arm64/*.exe
+nvda/addon/assets/content350/art/
+nvda/addon/assets/content350/audio/

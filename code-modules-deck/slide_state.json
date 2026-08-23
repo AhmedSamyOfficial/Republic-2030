@@ -1,0 +1,122 @@
+{
+  "project_info": {
+    "title": "بنية الملفات البرمجية",
+    "created": 1787145647.824,
+    "last_updated": 1787146254.691,
+    "total_slides": 10
+  },
+  "slides": [
+    {
+      "id": "cover",
+      "state": "edited",
+      "pageNum": 1
+    },
+    {
+      "id": "architecture",
+      "state": "edited",
+      "pageNum": 2
+    },
+    {
+      "id": "domain",
+      "state": "edited",
+      "pageNum": 3
+    },
+    {
+      "id": "countries",
+      "state": "edited",
+      "pageNum": 4
+    },
+    {
+      "id": "economy",
+      "state": "edited",
+      "pageNum": 5
+    },
+    {
+      "id": "tasks",
+      "state": "edited",
+      "pageNum": 6
+    },
+    {
+      "id": "crises_audio",
+      "state": "edited",
+      "pageNum": 7
+    },
+    {
+      "id": "integration",
+      "state": "edited",
+      "pageNum": 8
+    },
+    {
+      "id": "roadmap",
+      "state": "edited",
+      "pageNum": 9
+    },
+    {
+      "id": "closing",
+      "state": "edited",
+      "pageNum": 10
+    }
+  ],
+  "outline": [
+    {
+      "id": "cover",
+      "title": "بنية الملفات البرمجية",
+      "summary": "عرض مستقل يشرح الوحدات البرمجية المضافة للعبة Republic 2030 بعيداً عن تجربة اللعب نفسها.",
+      "image_plan": "Use a suitable image if needed"
+    },
+    {
+      "id": "architecture",
+      "title": "لماذا فصلنا الوحدات؟",
+      "summary": "توضيح مشكلة تداخل الملفات وكيف يمنع الفصل المعماري كسر الميزات عند التوسع.",
+      "image_plan": "Use a suitable image if needed"
+    },
+    {
+      "id": "domain",
+      "title": "النواة والنطاق المشترك",
+      "summary": "شرح GameDomain والمعرفات والجلسة وأنواع الحكم والقائد كنواة مستقرة تتواصل معها بقية الوحدات.",
+      "image_plan": "Use a suitable image if needed"
+    },
+    {
+      "id": "countries",
+      "title": "كل دولة كمحتوى مستقل",
+      "summary": "شرح CountryContentRegistry وCountryAdventureRegistry وكيف تملك كل دولة هوية وقصة وفصولاً وأهدافاً وقرارات.",
+      "image_plan": "Use a suitable image if needed"
+    },
+    {
+      "id": "economy",
+      "title": "الرصيد والميزات القابلة للتوسع",
+      "summary": "شرح LocalEconomy وWalletState وEconomyCatalog وقواعد منع السالب والتكرار، مع فصل الرصيد المحلي عن الدفع الحقيقي.",
+      "image_plan": "Use a suitable image if needed"
+    },
+    {
+      "id": "tasks",
+      "title": "المكافآت والمراجعة اليدوية",
+      "summary": "شرح RewardTasks وRewardTaskLedger وحالات المهمة ومنع التكرار وعدم أتمتة التفاعل الاجتماعي.",
+      "image_plan": "Use a suitable image if needed"
+    },
+    {
+      "id": "crises_audio",
+      "title": "الأزمات والموسيقى السياقية",
+      "summary": "شرح StrategicCrisisCatalog ومحاكاة الأزمات الآمنة، وSectionMusic وInteractiveAudioManager لتبديل الموسيقى حسب القسم.",
+      "image_plan": "Use a suitable image if needed"
+    },
+    {
+      "id": "integration",
+      "title": "كيف تتصل الوحدات؟",
+      "summary": "مخطط يوضح تدفق البيانات من شاشة البداية إلى المحتوى والمحركات والاقتصاد والمهام، مع قواعد الاعتماد.",
+      "image_plan": "Use a suitable image if needed"
+    },
+    {
+      "id": "roadmap",
+      "title": "مسار التوسع القادم",
+      "summary": "خطة نقل المحركات والمحتوى إلى وحدات مستقلة، ثم إضافة حسابات ومزامنة ودفع موثق في مراحل لاحقة.",
+      "image_plan": "Use a suitable image if needed"
+    },
+    {
+      "id": "closing",
+      "title": "الخلاصة",
+      "summary": "رسالة ختامية تلخص أن البنية الجديدة تجعل اللعبة قابلة للتوسع دون تداخل أو فقدان للحالة.",
+      "image_plan": "Use a suitable image if needed"
+    }
+  ]
+}

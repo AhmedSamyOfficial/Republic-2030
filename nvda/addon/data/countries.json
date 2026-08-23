@@ -1,0 +1,2128 @@
+{
+  "schema": 1,
+  "profiles": [
+    {
+      "iso3": "ABW",
+      "name": "Aruba",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "AFG",
+      "name": "Afghanistan",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "AGO",
+      "name": "Angola",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "AIA",
+      "name": "Anguilla",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "ALA",
+      "name": "Åland Islands",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "ALB",
+      "name": "Albania",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "AND",
+      "name": "Andorra",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "ARE",
+      "name": "United Arab Emirates",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "ARG",
+      "name": "Argentina",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "ARM",
+      "name": "Armenia",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "ASM",
+      "name": "American Samoa",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "ATA",
+      "name": "Antarctica",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "ATF",
+      "name": "French Southern Territories",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "ATG",
+      "name": "Antigua and Barbuda",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "AUS",
+      "name": "Australia",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "AUT",
+      "name": "Austria",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "AZE",
+      "name": "Azerbaijan",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "BDI",
+      "name": "Burundi",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "BEL",
+      "name": "Belgium",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "BEN",
+      "name": "Benin",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "BES",
+      "name": "Bonaire, Sint Eustatius and Saba",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "BFA",
+      "name": "Burkina Faso",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "BGD",
+      "name": "Bangladesh",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "BGR",
+      "name": "Bulgaria",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "BHR",
+      "name": "Bahrain",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "BHS",
+      "name": "Bahamas",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "BIH",
+      "name": "Bosnia and Herzegovina",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "BLM",
+      "name": "Saint Barthélemy",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "BLR",
+      "name": "Belarus",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "BLZ",
+      "name": "Belize",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "BMU",
+      "name": "Bermuda",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "BOL",
+      "name": "Bolivia, Plurinational State of",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "BRA",
+      "name": "Brazil",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "BRB",
+      "name": "Barbados",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "BRN",
+      "name": "Brunei Darussalam",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "BTN",
+      "name": "Bhutan",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "BVT",
+      "name": "Bouvet Island",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "BWA",
+      "name": "Botswana",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "CAF",
+      "name": "Central African Republic",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "CAN",
+      "name": "Canada",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "CCK",
+      "name": "Cocos (Keeling) Islands",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "CHE",
+      "name": "Switzerland",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "CHL",
+      "name": "Chile",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "CHN",
+      "name": "China",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "CIV",
+      "name": "Côte d'Ivoire",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "CMR",
+      "name": "Cameroon",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "COD",
+      "name": "Congo, The Democratic Republic of the",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "COG",
+      "name": "Congo",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "COK",
+      "name": "Cook Islands",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "COL",
+      "name": "Colombia",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "COM",
+      "name": "Comoros",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "CPV",
+      "name": "Cabo Verde",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "CRI",
+      "name": "Costa Rica",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "CUB",
+      "name": "Cuba",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "CUW",
+      "name": "Curaçao",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "CXR",
+      "name": "Christmas Island",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "CYM",
+      "name": "Cayman Islands",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "CYP",
+      "name": "Cyprus",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "CZE",
+      "name": "Czechia",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "DEU",
+      "name": "Germany",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "DJI",
+      "name": "Djibouti",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "DMA",
+      "name": "Dominica",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "DNK",
+      "name": "Denmark",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "DOM",
+      "name": "Dominican Republic",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "DZA",
+      "name": "Algeria",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "ECU",
+      "name": "Ecuador",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "EGY",
+      "name": "Egypt",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "ERI",
+      "name": "Eritrea",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "ESH",
+      "name": "Western Sahara",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "ESP",
+      "name": "Spain",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "EST",
+      "name": "Estonia",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "ETH",
+      "name": "Ethiopia",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "FIN",
+      "name": "Finland",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "FJI",
+      "name": "Fiji",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "FLK",
+      "name": "Falkland Islands (Malvinas)",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "FRA",
+      "name": "France",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "FRO",
+      "name": "Faroe Islands",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "FSM",
+      "name": "Micronesia, Federated States of",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "GAB",
+      "name": "Gabon",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "GBR",
+      "name": "United Kingdom",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "GEO",
+      "name": "Georgia",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "GGY",
+      "name": "Guernsey",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "GHA",
+      "name": "Ghana",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "GIB",
+      "name": "Gibraltar",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "GIN",
+      "name": "Guinea",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "GLP",
+      "name": "Guadeloupe",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "GMB",
+      "name": "Gambia",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "GNB",
+      "name": "Guinea-Bissau",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "GNQ",
+      "name": "Equatorial Guinea",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "GRC",
+      "name": "Greece",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "GRD",
+      "name": "Grenada",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "GRL",
+      "name": "Greenland",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "GTM",
+      "name": "Guatemala",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "GUF",
+      "name": "French Guiana",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "GUM",
+      "name": "Guam",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "GUY",
+      "name": "Guyana",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "HKG",
+      "name": "Hong Kong",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "HMD",
+      "name": "Heard Island and McDonald Islands",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "HND",
+      "name": "Honduras",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "HRV",
+      "name": "Croatia",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "HTI",
+      "name": "Haiti",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "HUN",
+      "name": "Hungary",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "IDN",
+      "name": "Indonesia",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "IMN",
+      "name": "Isle of Man",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "IND",
+      "name": "India",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "IOT",
+      "name": "British Indian Ocean Territory",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "IRL",
+      "name": "Ireland",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "IRN",
+      "name": "Iran, Islamic Republic of",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "IRQ",
+      "name": "Iraq",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "ISL",
+      "name": "Iceland",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "ISR",
+      "name": "Israel",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "ITA",
+      "name": "Italy",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "JAM",
+      "name": "Jamaica",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "JEY",
+      "name": "Jersey",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "JOR",
+      "name": "Jordan",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "JPN",
+      "name": "Japan",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "KAZ",
+      "name": "Kazakhstan",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "KEN",
+      "name": "Kenya",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "KGZ",
+      "name": "Kyrgyzstan",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "KHM",
+      "name": "Cambodia",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "KIR",
+      "name": "Kiribati",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "KNA",
+      "name": "Saint Kitts and Nevis",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "KOR",
+      "name": "Korea, Republic of",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "KWT",
+      "name": "Kuwait",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "LAO",
+      "name": "Lao People's Democratic Republic",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "LBN",
+      "name": "Lebanon",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "LBR",
+      "name": "Liberia",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "LBY",
+      "name": "Libya",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "LCA",
+      "name": "Saint Lucia",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "LIE",
+      "name": "Liechtenstein",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "LKA",
+      "name": "Sri Lanka",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "LSO",
+      "name": "Lesotho",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "LTU",
+      "name": "Lithuania",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "LUX",
+      "name": "Luxembourg",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "LVA",
+      "name": "Latvia",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "MAC",
+      "name": "Macao",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "MAF",
+      "name": "Saint Martin (French part)",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "MAR",
+      "name": "Morocco",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "MCO",
+      "name": "Monaco",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "MDA",
+      "name": "Moldova, Republic of",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "MDG",
+      "name": "Madagascar",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "MDV",
+      "name": "Maldives",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "MEX",
+      "name": "Mexico",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "MHL",
+      "name": "Marshall Islands",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "MKD",
+      "name": "North Macedonia",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "MLI",
+      "name": "Mali",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "MLT",
+      "name": "Malta",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "MMR",
+      "name": "Myanmar",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "MNE",
+      "name": "Montenegro",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "MNG",
+      "name": "Mongolia",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "MNP",
+      "name": "Northern Mariana Islands",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "MOZ",
+      "name": "Mozambique",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "MRT",
+      "name": "Mauritania",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "MSR",
+      "name": "Montserrat",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "MTQ",
+      "name": "Martinique",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "MUS",
+      "name": "Mauritius",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "MWI",
+      "name": "Malawi",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "MYS",
+      "name": "Malaysia",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "MYT",
+      "name": "Mayotte",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "NAM",
+      "name": "Namibia",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "NCL",
+      "name": "New Caledonia",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "NER",
+      "name": "Niger",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "NFK",
+      "name": "Norfolk Island",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "NGA",
+      "name": "Nigeria",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "NIC",
+      "name": "Nicaragua",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "NIU",
+      "name": "Niue",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "NLD",
+      "name": "Netherlands",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "NOR",
+      "name": "Norway",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "NPL",
+      "name": "Nepal",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "NRU",
+      "name": "Nauru",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "NZL",
+      "name": "New Zealand",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "OMN",
+      "name": "Oman",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "PAK",
+      "name": "Pakistan",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "PAN",
+      "name": "Panama",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "PCN",
+      "name": "Pitcairn",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "PER",
+      "name": "Peru",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "PHL",
+      "name": "Philippines",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "PLW",
+      "name": "Palau",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "PNG",
+      "name": "Papua New Guinea",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "POL",
+      "name": "Poland",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "PRI",
+      "name": "Puerto Rico",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "PRK",
+      "name": "Korea, Democratic People's Republic of",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "PRT",
+      "name": "Portugal",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "PRY",
+      "name": "Paraguay",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "PSE",
+      "name": "Palestine, State of",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "PYF",
+      "name": "French Polynesia",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "QAT",
+      "name": "Qatar",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "REU",
+      "name": "Réunion",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "ROU",
+      "name": "Romania",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "RUS",
+      "name": "Russian Federation",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "RWA",
+      "name": "Rwanda",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "SAU",
+      "name": "Saudi Arabia",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    },
+    {
+      "iso3": "SDN",
+      "name": "Sudan",
+      "summary": "سيناريو دولة قابل للتخصيص في جمهورية 2030.",
+      "starting_state": {
+        "treasury": 100,
+        "stability": 60,
+        "legitimacy": 55,
+        "food_security": 65
+      }
+    }
+  ]
+}

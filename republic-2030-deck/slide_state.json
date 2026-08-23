@@ -1,0 +1,144 @@
+{
+  "project_info": {
+    "title": "جمهورية 2030",
+    "created": 1787029806.86,
+    "last_updated": 1787030244.162,
+    "total_slides": 12
+  },
+  "slides": [
+    {
+      "id": "cover",
+      "state": "edited",
+      "pageNum": 1
+    },
+    {
+      "id": "core_loop",
+      "state": "edited",
+      "pageNum": 2
+    },
+    {
+      "id": "command_center",
+      "state": "edited",
+      "pageNum": 3
+    },
+    {
+      "id": "world_diplomacy",
+      "state": "edited",
+      "pageNum": 4
+    },
+    {
+      "id": "un_alliances",
+      "state": "edited",
+      "pageNum": 5
+    },
+    {
+      "id": "economy",
+      "state": "edited",
+      "pageNum": 6
+    },
+    {
+      "id": "technology",
+      "state": "edited",
+      "pageNum": 7
+    },
+    {
+      "id": "strategic_ai",
+      "state": "edited",
+      "pageNum": 8
+    },
+    {
+      "id": "society_climate",
+      "state": "edited",
+      "pageNum": 9
+    },
+    {
+      "id": "audio_visual",
+      "state": "edited",
+      "pageNum": 10
+    },
+    {
+      "id": "current_state",
+      "state": "edited",
+      "pageNum": 11
+    },
+    {
+      "id": "next_steps",
+      "state": "edited",
+      "pageNum": 12
+    }
+  ],
+  "outline": [
+    {
+      "id": "cover",
+      "title": "جمهورية 2030",
+      "summary": "عنوان العرض: محاكاة سياسية استراتيجية للأندرويد، مع تعريف موجز بنسخة Kotlin الحالية.",
+      "image_plan": "Use a suitable image if needed"
+    },
+    {
+      "id": "core_loop",
+      "title": "الفكرة: اللاعب يدير دولة تحت ضغط دائم",
+      "summary": "حلقة اللعب الأساسية: قرار، ردود شعبية ودولية، أزمة أو فرصة، ثم قرار جديد.",
+      "image_plan": "Use a suitable image if needed"
+    },
+    {
+      "id": "command_center",
+      "title": "لوحة القيادة: مركز رئاسة متكامل",
+      "summary": "الإحاطة الرئاسية وغرفة العمليات والقرارات المؤكدة بالنقر المزدوج مع التغذية الصوتية والحركية.",
+      "image_plan": "Use a suitable image if needed"
+    },
+    {
+      "id": "world_diplomacy",
+      "title": "العالم: 193 دولة ومشهد دبلوماسي متغير",
+      "summary": "الأطلس العالمي، ملفات الدول، العلاقات، التوتر، التجارة، والمواقف المتغيرة.",
+      "image_plan": "Use a suitable image if needed"
+    },
+    {
+      "id": "un_alliances",
+      "title": "الأمم المتحدة والتحالفات: القوة تحتاج شرعية",
+      "summary": "الجمعية العامة والتصويت والعقوبات، إلى جانب التكتلات والالتزامات ومحاكاة الحرب الشاملة.",
+      "image_plan": "Use a suitable image if needed"
+    },
+    {
+      "id": "economy",
+      "title": "الاقتصاد العالمي: كل مورد يصنع نفوذاً",
+      "summary": "الميزانيات والموارد والأسعار وعقود التجارة والديون وتأثير الحروب والعقوبات.",
+      "image_plan": "Use a suitable image if needed"
+    },
+    {
+      "id": "technology",
+      "title": "التكنولوجيا: البحث يغيّر قواعد الدولة",
+      "summary": "شجرة البحث المدني والدفاعي والاقتصادي والصحي والفضائي ومتطلبات فتح العقد.",
+      "image_plan": "Use a suitable image if needed"
+    },
+    {
+      "id": "strategic_ai",
+      "title": "الذكاء الاستراتيجي: الدول لا ترد بالطريقة نفسها",
+      "summary": "تقييم المصالح والمخاطر والذاكرة الدبلوماسية واختيار التعاون أو المساومة أو الضغط أو التصعيد.",
+      "image_plan": "Use a suitable image if needed"
+    },
+    {
+      "id": "society_climate",
+      "title": "المجتمع والمناخ: الاستقرار يبدأ من الداخل",
+      "summary": "الإعلام والرأي العام والانتخابات، مع الكوارث الطبيعية والمناخ وتأثيرهما في الاقتصاد والهجرة والاستقرار.",
+      "image_plan": "Use a suitable image if needed"
+    },
+    {
+      "id": "audio_visual",
+      "title": "الصوت والهوية: الدولة تُسمع قبل أن تُفهم",
+      "summary": "الموسيقى التفاعلية والمؤثرات الصوتية وتصميم RTL والهوية الرئاسية والبطاقات المرئية.",
+      "image_plan": "Use a suitable image if needed"
+    },
+    {
+      "id": "current_state",
+      "title": "ما الذي يميز النسخة الحالية؟",
+      "summary": "تطبيق Android أصلي بـKotlin وJetpack Compose يعمل محلياً، مع APK Debug قابل للتثبيت ومساحات التوسع المتبقية.",
+      "image_plan": "Use a suitable image if needed"
+    },
+    {
+      "id": "next_steps",
+      "title": "الخطوة التالية: تحويل الأنظمة إلى قصة دولة",
+      "summary": "ربط المحركات بدورات زمنية وحفظ الحالة وتوسيع الأحداث والخريطة والأصول وإصدار Release APK.",
+      "image_plan": "Use a suitable image if needed"
+    }
+  ]
+}
