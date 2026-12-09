@@ -1,0 +1,23 @@
+# بناء Windows لـRepublic 2030: كل push بيتأكد إن الكود بيتبني فعلًا
+name: Build Windows
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure
+        run: cmake -S windows/cpp -B build -DCMAKE_BUILD_TYPE=Release
+      - name: Build
+        run: cmake --build build --config Release
+      - name: تأكيد إن الملف التنفيذي اتبنى
+        shell: pwsh
+        run: |
+          $exe = Get-ChildItem -Path build -Recurse -Filter 'republic2030-*.exe' | Select-Object -First 1
+          if (-not $exe) { throw 'البناء خلص من غير ما يطلع exe' }
+          "built: $($exe.FullName)"
+          "size: $($exe.Length) bytes"
+          if ($exe.Length -lt 1024) { throw 'الملف التنفيذي صغير أوي، البناء مش سليم' }
