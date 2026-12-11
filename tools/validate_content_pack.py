@@ -1,45 +1,98 @@
+#!/usr/bin/env python3
+# -*- coding: UTF-8 -*-
+"""Validate the Republic 2030 content pack that ships with the NVDA add-on.
+
+The pack itself (art and audio) lives in the GitHub release, so this script
+verifies the files that are in the checkout and reports the rest as missing
+rather than failing. The data files are always in the repository and are
+checked strictly.
+
+Usage::
+
+    python3 tools/validate_content_pack.py
+    python3 tools/validate_content_pack.py --root path/to/content350
+"""
+from __future__ import annotations
+
+import argparse
 import hashlib
 import json
+import shutil
 import subprocess
+import sys
 from pathlib import Path
 
-ROOT = Path('/home/ubuntu/republic-2030-native/app/src/main/assets/content350')
-manifest = json.loads((ROOT / 'content_manifest.json').read_text(encoding='utf-8'))
-assert manifest['pack_id'] == 'republic-2030-content-350'
-assert manifest['version'] == '350.1'
-assert manifest['files'], 'manifest must contain files'
+DEFAULT_ROOT = Path(__file__).resolve().parents[1] / "nvda" / "addon" / "assets" / "content350"
 
-for item in manifest['files']:
-    path = ROOT / item['path']
-    assert path.is_file(), f'missing asset: {item["path"]}'
-    assert path.stat().st_size == item['bytes'], f'size mismatch: {item["path"]}'
-    digest = hashlib.sha256(path.read_bytes()).hexdigest()
-    assert digest == item['sha256'], f'sha mismatch: {item["path"]}'
 
-countries = json.loads((ROOT / 'data/country_content_catalog.json').read_text(encoding='utf-8'))['countries']
-events = json.loads((ROOT / 'data/event_deck.json').read_text(encoding='utf-8'))['events']
-assert len(countries) >= 193, f'country scenarios: {len(countries)}'
-assert len({c['iso3'] for c in countries}) == len(countries), 'duplicate country code'
-assert len(events) >= 200, f'events: {len(events)}'
-assert all(len(c['chapters']) == 12 for c in countries), 'country chapter count mismatch'
+def load_json(path: Path):
+    """Read one JSON document and refuse a file that holds more than one."""
+    text = path.read_text(encoding="utf-8")
+    decoder = json.JSONDecoder()
+    value, end = decoder.raw_decode(text)
+    if text[end:].strip():
+        raise SystemExit(f"{path.name} holds more than one JSON document; it must hold exactly one")
+    return value
 
-music = sorted((ROOT / 'audio/music').glob('*.mp3'))
-assert len(music) >= 10, f'music tracks: {len(music)}'
-for path in music:
-    probe = subprocess.run(
-        ['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'default=noprint_wrappers=1:nokey=1', str(path)],
-        check=True,
-        capture_output=True,
-        text=True,
-    )
-    duration = float(probe.stdout.strip())
-    assert duration >= 150.0, f'track too short: {path.name} ({duration:.1f}s)'
 
-print(json.dumps({
-    'manifest_files': len(manifest['files']),
-    'manifest_bytes': sum(item['bytes'] for item in manifest['files']),
-    'country_scenarios': len(countries),
-    'events': len(events),
-    'music_tracks': len(music),
-    'status': 'PASS',
-}, ensure_ascii=False, indent=2))
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--root", type=Path, default=DEFAULT_ROOT, help="the content350 folder")
+    arguments = parser.parse_args()
+    root: Path = arguments.root
+    if not root.is_dir():
+        raise SystemExit(f"content folder not found: {root}")
+
+    manifest = load_json(root / "content_manifest.json")
+    assert manifest["pack_id"] == "republic-2030-content-350", "unexpected pack id"
+    assert manifest["version"] == "350.1", f"unexpected pack version {manifest['version']}"
+    assert manifest["files"], "the manifest lists no files"
+
+    checked = 0
+    missing = []
+    for item in manifest["files"]:
+        path = root / item["path"]
+        if not path.is_file():
+            missing.append(item["path"])
+            continue
+        size = path.stat().st_size
+        assert size == item["bytes"], f"size mismatch: {item['path']} is {size}, manifest says {item['bytes']}"
+        digest = hashlib.sha256(path.read_bytes()).hexdigest()
+        assert digest == item["sha256"], f"sha mismatch: {item['path']}"
+        checked += 1
+
+    countries = load_json(root / "data" / "country_content_catalog.json")["countries"]
+    events = load_json(root / "data" / "event_deck.json")["events"]
+    assert len(countries) >= 193, f"country scenarios: {len(countries)}"
+    assert len({country["iso3"] for country in countries}) == len(countries), "duplicate country code"
+    assert all(len(country["chapters"]) == 12 for country in countries), "a country does not have 12 chapters"
+    assert len(events) >= 200, f"events: {len(events)}"
+    assert len({event["event_id"] for event in events}) == len(events), "duplicate event id"
+
+    music = sorted((root / "audio" / "music").glob("*.mp3"))
+    durations = 0
+    if music and shutil.which("ffprobe"):
+        for path in music:
+            probe = subprocess.run(
+                ["ffprobe", "-v", "error", "-show_entries", "format=duration",
+                 "-of", "default=noprint_wrappers=1:nokey=1", str(path)],
+                check=True, capture_output=True, text=True,
+            )
+            duration = float(probe.stdout.strip())
+            assert duration >= 150.0, f"track too short: {path.name} ({duration:.1f}s)"
+            durations += 1
+
+    print(json.dumps({
+        "manifest_files": len(manifest["files"]),
+        "files_verified": checked,
+        "files_not_in_checkout": len(missing),
+        "country_scenarios": len(countries),
+        "events": len(events),
+        "music_tracks_checked": durations,
+        "status": "PASS",
+    }, ensure_ascii=False, indent=2))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
