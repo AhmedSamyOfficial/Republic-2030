@@ -1,0 +1,26 @@
+name: Python tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Simulation engine and content pack
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: NVDA simulation engine
+        run: python3 tools/test_nvda_standalone.py
+
+      - name: Content pack manifest and data
+        run: python3 tools/validate_content_pack.py
