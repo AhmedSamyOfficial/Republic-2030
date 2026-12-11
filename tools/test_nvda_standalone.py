@@ -4,11 +4,11 @@ import sys
 import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "nvda-addon" / "globalPlugins"))
+sys.path.insert(0, str(ROOT / "nvda" / "addon" / "globalPlugins"))
 from game_engine import RepublicGame  # noqa: E402
 
 with tempfile.TemporaryDirectory() as tmp:
-    game = RepublicGame(ROOT / "nvda-addon" / "data", Path(tmp) / "save.json")
+    game = RepublicGame(ROOT / "nvda" / "addon" / "data", Path(tmp) / "save.json")
     assert len(game.profiles) == 194
     assert len(game.events) == 240
     assert "الدورة 1" in game.start(game.profiles[0]["iso3"])
